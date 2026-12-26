@@ -1,0 +1,69 @@
+=== 2026-12-26T10:15:44Z run 51928109637 attempt 1 job readme
+load: 0.47 0.12 0.04
+               total        used        free      shared  buff/cache   available
+Mem:           32022         511       28417          54        3093       31141
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        78G   36G   42G  46% /
+largest processes (RSS MB, elapsed, command):
+  130 00:39 /actions-runner/bin/Runner.Worker spawnclient 149 152
+  112 43:51 /actions-runner/bin/Runner.Listener run --jitconfig [redacted]
+  105 43:59 [redacted] -config /opt/aws/amazon-cloudwatch-agent/etc/amazon-cloudwatch-agent.toml -envconfig /opt/aws/amazon-cloudwatch-agent/etc/env-config.json -otelconfig
+  72 44:16 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+  44 44:19 php-fpm: master process (/etc/php/8.1/fpm/php-fpm.conf)
+bench output:
+=== 2026-12-26T10:16:46Z run 51928109637 attempt 1 job readme
+load: 0.84 0.30 0.11
+               total        used        free      shared  buff/cache   available
+Mem:           32022         646       28280          54        3096       31006
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        78G   36G   42G  46% /
+largest processes (RSS MB, elapsed, command):
+  133 01:01 /actions-runner/_work/graph-bench/graph-bench/.venv/bin/python -m graph_bench.runner.worker --db grafeo --selection
+  130 01:41 /actions-runner/bin/Runner.Worker spawnclient 149 152
+  112 44:53 /actions-runner/bin/Runner.Listener run --jitconfig [redacted]
+  107 45:01 [redacted] -config /opt/aws/amazon-cloudwatch-agent/etc/amazon-cloudwatch-agent.toml -envconfig /opt/aws/amazon-cloudwatch-agent/etc/env-config.json -otelconfig
+  72 45:18 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+grafeo-1: {"kind": "progress", "id": "benches/test_hops.py::test_hop_2_sql[grafeo-medium]"}
+bench output:
+=== 2026-12-26T10:17:47Z run 51928109637 attempt 1 job readme
+load: 0.95 0.44 0.17
+               total        used        free      shared  buff/cache   available
+Mem:           32022         653       28270          55        3098       30998
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        78G   36G   42G  46% /
+largest processes (RSS MB, elapsed, command):
+  136 02:02 /actions-runner/_work/graph-bench/graph-bench/.venv/bin/python -m graph_bench.runner.worker --db grafeo --selection
+  131 02:42 /actions-runner/bin/Runner.Worker spawnclient 149 152
+  113 45:54 /actions-runner/bin/Runner.Listener run --jitconfig [redacted]
+  107 46:02 [redacted] -config /opt/aws/amazon-cloudwatch-agent/etc/amazon-cloudwatch-agent.toml -envconfig /opt/aws/amazon-cloudwatch-agent/etc/env-config.json -otelconfig
+  72 46:19 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+grafeo-1: {"kind": "run", "id": "benches/test_sql_pgq.py::test_snb_sql_is6[grafeo-medium]"}
+bench output:
+=== 2026-12-26T10:18:49Z run 51928109637 attempt 1 job readme
+load: 0.98 0.54 0.23
+               total        used        free      shared  buff/cache   available
+Mem:           32022         941       27982          55        3098       30710
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        78G   36G   42G  46% /
+largest processes (RSS MB, elapsed, command):
+  420 00:08 /actions-runner/_work/graph-bench/graph-bench/.venv/bin/python -m graph_bench.runner.worker --db grafeo --selection
+  131 03:43 /actions-runner/bin/Runner.Worker spawnclient 149 152
+  113 46:55 /actions-runner/bin/Runner.Listener run --jitconfig [redacted]
+  107 47:03 [redacted] -config /opt/aws/amazon-cloudwatch-agent/etc/amazon-cloudwatch-agent.toml -envconfig /opt/aws/amazon-cloudwatch-agent/etc/env-config.json -otelconfig
+  72 47:20 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+grafeo-1: {"kind": "progress", "id": "benches/test_load.py::test_load_snb_rdf[grafeo-medium]"}
+bench output:
+=== 2026-12-26T10:19:50Z run 51928109637 attempt 1 job readme
+load: 1.00 0.63 0.28
+               total        used        free      shared  buff/cache   available
+Mem:           32022         959       27963          55        3099       30692
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        78G   36G   42G  46% /
+largest processes (RSS MB, elapsed, command):
+  441 01:10 /actions-runner/_work/graph-bench/graph-bench/.venv/bin/python -m graph_bench.runner.worker --db grafeo --selection
+  131 04:45 /actions-runner/bin/Runner.Worker spawnclient 149 152
+  113 47:57 /actions-runner/bin/Runner.Listener run --jitconfig [redacted]
+  107 48:05 [redacted] -config /opt/aws/amazon-cloudwatch-agent/etc/amazon-cloudwatch-agent.toml -envconfig /opt/aws/amazon-cloudwatch-agent/etc/env-config.json -otelconfig
+  72 48:22 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+grafeo-1: {"kind": "entry", "id": "benches/test_scans.py::test_scan_order_limit_rdf[grafeo-medium]", "status": "ok", "error": null, "timing": {"median_ns": 1335231141.0, "p99_ns": 1336033627.26, "min_ns": 1330470949, "iterations": 4}, "preflight_ns":
+bench output:
