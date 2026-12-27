@@ -110,7 +110,7 @@ def test_key_changes_with_pinned_downloads(tmp_path: Path, monkeypatch: pytest.M
     monkeypatch.setattr(cache, "_PKG", pkg)
     assert cache.dataset_key("push") == before
     pins = pkg / "databases" / "pins.py"
-    pins.write_text(pins.read_text(encoding="utf-8").replace("21.0.13", "21.0.14"), encoding="utf-8")
+    pins.write_text(pins.read_text(encoding="utf-8") + "# changed\n", encoding="utf-8")
     assert cache.dataset_key("push") != before
     assert "jpype" not in (cache._PKG / "databases" / "pins.py").read_text(encoding="utf-8")
 
