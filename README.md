@@ -255,15 +255,15 @@ Single-threaded.
 
 | Benchmark | Grafeo | DuckDB + DuckPGQ | LadybugDB | NeuG | Oxigraph | TuringDB | ArcadeDB† | FalkorDB† | HelixDB† | Neo4j† |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Empty database | **13.7** | 539 | 126 | ≠ | 14.1 | 1823 | 689 | **146** | 153 | 6055 |
+| Empty database | **13.9** | 537 | 126 | ≠ | 14.2 | 1597 | 689 | **146** | 153 | 6055 |
 
 ### Load (medium scale, s)
 
 | Benchmark | Grafeo | DuckDB + DuckPGQ | LadybugDB | NeuG | Oxigraph | TuringDB | ArcadeDB† | FalkorDB† | HelixDB† | Neo4j† |
 |---|---|---|---|---|---|---|---|---|---|---|
-| LDBC SNB | 2.19 | **1.55** | 1.89 | 5.48 | ⊘ | 5.64 | 3.82 | **3.12** | 70.0 | 10.4 |
-| Graphalytics | 0.897 | **0.625** | 0.891 | 3.36 | ⊘ | 3.40 | **1.05** | 12.1 | 53.8 | 10.2 |
-| LDBC SNB (RDF) | 3.27 | ⊘ | ⊘ | ⊘ | **2.35** | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| LDBC SNB | 2.18 | **1.56** | 1.87 | 5.51 | ⊘ | 5.54 | 3.82 | **3.12** | 70.0 | 10.4 |
+| Graphalytics | 0.891 | **0.624** | 0.880 | 3.26 | ⊘ | 3.43 | **1.05** | 12.1 | 53.8 | 10.2 |
+| LDBC SNB (RDF) | 3.32 | ⊘ | ⊘ | ⊘ | **2.35** | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
 
 ### Load (query language) (medium scale, s)
 
@@ -276,113 +276,113 @@ Single-threaded.
 
 | Benchmark | Grafeo | DuckDB + DuckPGQ | LadybugDB | NeuG | Oxigraph | TuringDB | ArcadeDB† | FalkorDB† | HelixDB† | Neo4j† |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Label scan | 57.4 | ⊘ | 83.1 | **57.1** | ⊘ | 157 | 12.2 | **9.12** | ⏱ | ⏱ |
-| Property filter | 145 | ⊘ | 187 | **114** | ⊘ | 391 | 94.5 | **57.1** | ⏱ | ⏱ |
-| Aggregation | 13.5 | ⊘ | **5.09** | 11.8 | ⊘ | 8.31 | 5.59 | **2.69** | ⊘ | 11.1 |
-| Order plus limit | 54.7 | ⊘ | 33.8 | **3.35** | ⊘ | 61.5 | 55.2 | **19.8** | ⏱ | 42.7 |
-| Property filter with average | 27.4 | ⊘ | **7.48** | 11.9 | ⊘ | 64.6 | 50.9 | **30.6** | ⏱ | 47.1 |
-| Label scan (SQL/PGQ) | 56.9 | **14.7** | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| Property filter (SQL/PGQ) | 145 | **70.5** | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| Aggregation (SQL/PGQ) | 13.4 | **4.41** | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| Order plus limit (SQL/PGQ) | 54.1 | **37.4** | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| Property filter with average (SQL/PGQ) | **27.4** | 34.8 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| Label scan (SPARQL) | **188** | ⊘ | ⊘ | ⊘ | 404 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| Property filter (SPARQL) | **2701** | ⊘ | ⊘ | ⊘ | 3423 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| Aggregation (SPARQL) | **115** | ⊘ | ⊘ | ⊘ | 240 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| Order plus limit (SPARQL) | **1335** | ⊘ | ⊘ | ⊘ | 1780 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| Property filter with average (SPARQL) | **793** | ⊘ | ⊘ | ⊘ | 1288 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| Label scan | 58.2 | ⊘ | 84.6 | **58.1** | ⊘ | 158 | 12.2 | **9.12** | ⏱ | ⏱ |
+| Property filter | 123 | ⊘ | 191 | **116** | ⊘ | 392 | 94.5 | **57.1** | ⏱ | ⏱ |
+| Aggregation | 13.0 | ⊘ | **5.09** | 12.0 | ⊘ | 8.25 | 5.59 | **2.69** | ⊘ | 11.1 |
+| Order plus limit | 44.9 | ⊘ | 33.8 | **3.34** | ⊘ | 61.9 | 55.2 | **19.8** | ⏱ | 42.7 |
+| Property filter with average | 21.1 | ⊘ | **7.47** | 12.0 | ⊘ | 64.7 | 50.9 | **30.6** | ⏱ | 47.1 |
+| Label scan (SQL/PGQ) | 57.0 | **14.1** | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| Property filter (SQL/PGQ) | 122 | **69.7** | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| Aggregation (SQL/PGQ) | 13.0 | **4.42** | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| Order plus limit (SQL/PGQ) | 45.0 | **37.7** | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| Property filter with average (SQL/PGQ) | **21.1** | 34.8 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| Label scan (SPARQL) | **195** | ⊘ | ⊘ | ⊘ | 403 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| Property filter (SPARQL) | **2662** | ⊘ | ⊘ | ⊘ | 3477 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| Aggregation (SPARQL) | **113** | ⊘ | ⊘ | ⊘ | 245 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| Order plus limit (SPARQL) | **1297** | ⊘ | ⊘ | ⊘ | 1825 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| Property filter with average (SPARQL) | **779** | ⊘ | ⊘ | ⊘ | 1449 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
 
 ### Hops (medium scale, ms)
 
 | Benchmark | Grafeo | DuckDB + DuckPGQ | LadybugDB | NeuG | Oxigraph | TuringDB | ArcadeDB† | FalkorDB† | HelixDB† | Neo4j† |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1-hop | 3.72 | ⊘ | 9.71 | **2.35** | ⊘ | ⏱ | **2.04** | 7.02 | ⏱ | 4.34 |
-| 2-hop | 239 | ⊘ | **109** | 130 | ⊘ | 166 | 102 | **43.2** | ⏱ | 73.6 |
-| Variable length 1 to 3 | 975 | ⊘ | ⏱ | ⏱ | ⊘ | **537** | 470 | ⏱ | ⏱ | **342** |
-| 1-hop (SQL/PGQ) | **3.87** | ⏱ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| 2-hop (SQL/PGQ) | **198** | 1069 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| Variable length 1 to 3 (SQL/PGQ) | **854** | ⏱ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| 1-hop (SPARQL) | **22.5** | ⊘ | ⊘ | ⊘ | 43.8 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| 2-hop (SPARQL) | **1057** | ⊘ | ⊘ | ⊘ | 3343 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| IC13 shortest path | **21.1** | ⊘ | 91.7 | 172 | ⊘ | ✗ | **3.32** | ✗ | ⏱ | 6.48 |
+| 1-hop | 3.44 | ⊘ | 9.65 | **2.37** | ⊘ | ⏱ | **2.04** | 7.02 | ⏱ | 4.34 |
+| 2-hop | 237 | ⊘ | **109** | 133 | ⊘ | 163 | 102 | **43.2** | ⏱ | 73.6 |
+| Variable length 1 to 3 | 955 | ⊘ | ⏱ | ⏱ | ⊘ | **532** | 470 | ⏱ | ⏱ | **342** |
+| 1-hop (SQL/PGQ) | **3.63** | ⏱ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| 2-hop (SQL/PGQ) | **196** | 1063 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| Variable length 1 to 3 (SQL/PGQ) | **799** | ⏱ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| 1-hop (SPARQL) | **22.1** | ⊘ | ⊘ | ⊘ | 42.1 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| 2-hop (SPARQL) | **1038** | ⊘ | ⊘ | ⊘ | 3215 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| IC13 shortest path | **21.4** | ⊘ | 91.6 | 172 | ⊘ | ✗ | **3.32** | ✗ | ⏱ | 6.48 |
 
 ### Pattern matching (small scale, ms)
 
 | Benchmark | Grafeo | DuckDB + DuckPGQ | LadybugDB | NeuG | Oxigraph | TuringDB | ArcadeDB† | FalkorDB† | HelixDB† | Neo4j† |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Multi-pattern join (SPARQL) | **16.1** | ⊘ | ⊘ | ⊘ | ⏱ | ⊘ |  |  |  |  |
+| Multi-pattern join (SPARQL) | **14.7** | ⊘ | ⊘ | ⊘ | ⏱ | ⊘ |  |  |  |  |
 
 ### Pattern matching (medium scale, ms)
 
 | Benchmark | Grafeo | DuckDB + DuckPGQ | LadybugDB | NeuG | Oxigraph | TuringDB | ArcadeDB† | FalkorDB† | HelixDB† | Neo4j† |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Triangles through a person | **7.16** | ⊘ | 36.3 | 11.6 | ⊘ | ⏱ | ⏱ | 59.3 | ⊘ | **28.3** |
-| 4-cycles through a person | **150** | ⊘ | 3058 | 868 | ⊘ | ⏱ | ⏱ | ⏱ | ⊘ | **129** |
-| Common friends | **5.62** | ⊘ | 19.6 | 63.0 | ⊘ | 104 | ⏱ | 28.1 | 39.2 | **4.05** |
-| Multi-pattern join | 17.7 | ⊘ | 90.4 | **7.29** | ⊘ | 15.9 | **49.7** | ⏱ | ⊘ | 60.4 |
-| Triangles through a hub person | **259** | ⊘ | 1921 | 394 | ⊘ | ⏱ | **1976** | ⏱ | ⊘ | ⏱ |
-| Triangles, whole graph | **2032** | ⊘ | 3121 | 3942 | ⊘ | ⏱ | ⏱ | ⏱ | ⊘ | ⏱ |
-| 2-hop paths, whole graph | 72.9 | ⊘ | **12.5** | 571 | ⊘ | 1912 | ⏱ | ⏱ | ⏱ | ⏱ |
-| 2-hop paths per source, top 10 | 5883 | ⊘ | **4369** | ⏱ | ⊘ | ⏱ | ⏱ | ⏱ | ⊘ | ⏱ |
-| Out-degree, top 10 | 43.7 | ⊘ | **14.1** | 38.4 | ⊘ | 55.5 | **32.5** | 52.3 | ⊘ | 54.1 |
+| Triangles through a person | **6.75** | ⊘ | 36.3 | 11.6 | ⊘ | ⏱ | ⏱ | 59.3 | ⊘ | **28.3** |
+| 4-cycles through a person | **149** | ⊘ | 3045 | 869 | ⊘ | ⏱ | ⏱ | ⏱ | ⊘ | **129** |
+| Common friends | **5.29** | ⊘ | 19.7 | 64.1 | ⊘ | 101 | ⏱ | 28.1 | 39.2 | **4.05** |
+| Multi-pattern join | 18.0 | ⊘ | 90.0 | **7.54** | ⊘ | 15.9 | **49.7** | ⏱ | ⊘ | 60.4 |
+| Triangles through a hub person | **256** | ⊘ | 1914 | 395 | ⊘ | ⏱ | **1976** | ⏱ | ⊘ | ⏱ |
+| Triangles, whole graph | **2009** | ⊘ | 3112 | 3969 | ⊘ | ⏱ | ⏱ | ⏱ | ⊘ | ⏱ |
+| 2-hop paths, whole graph | 74.6 | ⊘ | **12.4** | 571 | ⊘ | 1825 | ⏱ | ⏱ | ⏱ | ⏱ |
+| 2-hop paths per source, top 10 | 5886 | ⊘ | **4361** | ⏱ | ⊘ | ⏱ | ⏱ | ⏱ | ⊘ | ⏱ |
+| Out-degree, top 10 | 44.3 | ⊘ | **14.2** | 37.9 | ⊘ | 57.1 | **32.5** | 52.3 | ⊘ | 54.1 |
 | Trail semantics with self-loops | ✓ | ⊘ | ≠ | ≠ | ⊘ | ≠ | ✓ | ≠ | ≠ | ✓ |
-| Triangles through a person (SQL/PGQ) | **7.66** | ⏱ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| 4-cycles through a person (SQL/PGQ) | **152** | ⏱ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| Common friends (SQL/PGQ) | **5.97** | ⏱ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| Multi-pattern join (SQL/PGQ) | **21.3** | ✗ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| Triangles through a person (SPARQL) | **514** | ⊘ | ⊘ | ⊘ | 2299 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| 4-cycles through a person (SPARQL) | **1432** | ⊘ | ⊘ | ⊘ | ⏱ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| Common friends (SPARQL) | **18.8** | ⊘ | ⊘ | ⊘ | ⏱ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| Triangles through a person (SQL/PGQ) | **7.40** | ⏱ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| 4-cycles through a person (SQL/PGQ) | **150** | ⏱ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| Common friends (SQL/PGQ) | **5.63** | ⏱ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| Multi-pattern join (SQL/PGQ) | **21.6** | ✗ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| Triangles through a person (SPARQL) | **516** | ⊘ | ⊘ | ⊘ | 2330 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| 4-cycles through a person (SPARQL) | **1379** | ⊘ | ⊘ | ⊘ | ⏱ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| Common friends (SPARQL) | **18.7** | ⊘ | ⊘ | ⊘ | ⏱ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
 | Multi-pattern join (SPARQL) |  |  |  |  |  |  | ⊘ | ⊘ | ⊘ | ⊘ |
 
 ### Complex queries (medium scale, ms)
 
 | Benchmark | Grafeo | DuckDB + DuckPGQ | LadybugDB | NeuG | Oxigraph | TuringDB | ArcadeDB† | FalkorDB† | HelixDB† | Neo4j† |
 |---|---|---|---|---|---|---|---|---|---|---|
-| IS1 person profile | 2.65 | ⊘ | 5.62 | **2.20** | ⊘ | ⏱ | **1.14** | ⏱ | ⏱ | ⏱ |
-| IS2 recent messages of a person | 5.68 | ⊘ | 484 | **4.50** | ⊘ | 164 | **2.84** | 7.19 | ⏱ | 8.72 |
-| IS3 friends of a person | **10.9** | ⊘ | 20.1 | 12.4 | ⊘ | 124 | **8.61** | 9.41 | ⊘ | ⏱ |
-| IS4 message content | 2.49 | ⊘ | 68.2 | **1.66** | ⊘ | 76.6 | ⏱ | ⏱ | ⏱ | **4.17** |
-| IS5 message creator | 2.13 | ⊘ | 37.0 | **1.60** | ⊘ | 77.7 | ⏱ | ⏱ | **32.3** | ⏱ |
-| IS6 forum of a message | 3.48 | ⊘ | 206 | **2.31** | ⊘ | 115 | 109 | ⏱ | **46.2** | ⏱ |
-| IS7 replies of a message | 6.69 | ⊘ | 45.7 | **3.83** | ⊘ | 163 | **2.37** | 9.30 | ⊘ | 5.50 |
-| IC2 recent messages by friends | 14.6 | ⊘ | 61.8 | **7.77** | ⊘ | 150 | 21.1 | **10.2** | ⏱ | 29.0 |
-| IC6 tag co-occurrence | 454 | ⊘ | 555 | **190** | ⊘ | 440 | 431 | 548 | ⊘ | **318** |
+| IS1 person profile | 2.36 | ⊘ | 5.62 | **2.22** | ⊘ | ⏱ | **1.14** | ⏱ | ⏱ | ⏱ |
+| IS2 recent messages of a person | 5.54 | ⊘ | 485 | **4.52** | ⊘ | 158 | **2.84** | 7.19 | ⏱ | 8.72 |
+| IS3 friends of a person | **10.7** | ⊘ | 20.0 | 12.5 | ⊘ | 118 | **8.61** | 9.41 | ⊘ | ⏱ |
+| IS4 message content | 2.19 | ⊘ | 67.8 | **1.66** | ⊘ | 74.4 | ⏱ | ⏱ | ⏱ | **4.17** |
+| IS5 message creator | 1.88 | ⊘ | 36.6 | **1.59** | ⊘ | 76.1 | ⏱ | ⏱ | **32.3** | ⏱ |
+| IS6 forum of a message | 3.21 | ⊘ | 206 | **2.31** | ⊘ | 113 | 109 | ⏱ | **46.2** | ⏱ |
+| IS7 replies of a message | 6.65 | ⊘ | 45.3 | **3.88** | ⊘ | 149 | **2.37** | 9.30 | ⊘ | 5.50 |
+| IC2 recent messages by friends | 14.2 | ⊘ | 61.4 | **7.80** | ⊘ | 142 | 21.1 | **10.2** | ⏱ | 29.0 |
+| IC6 tag co-occurrence | 446 | ⊘ | 555 | **190** | ⊘ | 427 | 431 | 548 | ⊘ | **318** |
 
 ### Algorithms (medium scale, ms)
 
 | Benchmark | Grafeo | DuckDB + DuckPGQ | LadybugDB | NeuG | Oxigraph | TuringDB | ArcadeDB† | FalkorDB† | HelixDB† | Neo4j† |
 |---|---|---|---|---|---|---|---|---|---|---|
-| BFS | **29.5** | ⏱ | 87.2 | 71.2 | ⊘ | ⊘ | ⏱ | ⏱ | ⊘ | ⏱ |
-| WCC | 48.3 | ⏱ | ✗ | **27.1** | ⊘ | ⊘ | ⏱ | **14.9** | ⊘ | 107 |
-| PageRank | **83.4** | 131 | ✗ | ⏱ | ⊘ | ⊘ | 121 | **15.6** | ⊘ | ⏱ |
+| BFS | **27.8** | ⏱ | 86.7 | 71.2 | ⊘ | ⊘ | ⏱ | ⏱ | ⊘ | ⏱ |
+| WCC | 48.6 | ⏱ | ✗ | **26.8** | ⊘ | ⊘ | ⏱ | **14.9** | ⊘ | 107 |
+| PageRank | **83.5** | 130 | ✗ | ⏱ | ⊘ | ⊘ | 121 | **15.6** | ⊘ | ⏱ |
 
 ### RDF/SPARQL (medium scale, ms)
 
 | Benchmark | Grafeo | DuckDB + DuckPGQ | LadybugDB | NeuG | Oxigraph | TuringDB | ArcadeDB† | FalkorDB† | HelixDB† | Neo4j† |
 |---|---|---|---|---|---|---|---|---|---|---|
-| IS1 person profile | **13.9** | ⊘ | ⊘ | ⊘ | 14.0 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| IS4 message content | **7.49** | ⊘ | ⊘ | ⊘ | 7.54 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| IS6 forum of a message | 12.1 | ⊘ | ⊘ | ⊘ | **10.7** | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| IS1 person profile | **13.6** | ⊘ | ⊘ | ⊘ | 14.1 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| IS4 message content | **7.54** | ⊘ | ⊘ | ⊘ | 7.62 | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| IS6 forum of a message | 11.8 | ⊘ | ⊘ | ⊘ | **10.7** | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
 
 ### SQL/PGQ (medium scale, ms)
 
 | Benchmark | Grafeo | DuckDB + DuckPGQ | LadybugDB | NeuG | Oxigraph | TuringDB | ArcadeDB† | FalkorDB† | HelixDB† | Neo4j† |
 |---|---|---|---|---|---|---|---|---|---|---|
-| IS1 person profile | **2.92** | ⏱ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| IS4 message content | **2.51** | ✗ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| IS1 person profile | **2.67** | ⏱ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| IS4 message content | **2.24** | ✗ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
 | IS6 forum of a message | ⏱ | ✗ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
-| IC13 shortest path | **23.0** | ⏱ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| IC13 shortest path | **22.6** | ⏱ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
 
 ### Memory (medium scale, MiB)
 
 | Dataset | Grafeo | DuckDB + DuckPGQ | LadybugDB | NeuG | Oxigraph | TuringDB | ArcadeDB† | FalkorDB† | HelixDB† | Neo4j† |
 |---|---|---|---|---|---|---|---|---|---|---|
-| LDBC SNB, loaded | 58.3 | 59.8 | 124 | **28.3** | ⊘ | 190 | 851 | 434 | 684 | **83.6** |
-| LDBC SNB, peak during load | **101** | 141 | 182 | 136 | ⊘ | 360 | 1007 | **488** | 740 | 5021 |
-| Graphalytics, loaded | 37.7 | 38.4 | 98.7 | **17.5** | ⊘ | 93.5 | 308 | 353 | 575 | **112** |
-| Graphalytics, peak during load | **80.2** | 120 | 157 | 129 | ⊘ | 264 | 543 | **407** | 630 | 5022 |
-| LDBC SNB (RDF), loaded | 353 | ⊘ | ⊘ | ⊘ | **278** | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
+| LDBC SNB, loaded | 59.1 | 59.1 | 125 | **27.9** | ⊘ | 191 | 851 | 434 | 684 | **83.6** |
+| LDBC SNB, peak during load | **105** | 141 | 183 | 135 | ⊘ | 362 | 1007 | **488** | 740 | 5021 |
+| Graphalytics, loaded | 37.9 | 38.4 | 98.6 | **17.3** | ⊘ | 93.7 | 308 | 353 | 575 | **112** |
+| Graphalytics, peak during load | **80.4** | 120 | 157 | 129 | ⊘ | 264 | 543 | **407** | 630 | 5022 |
+| LDBC SNB (RDF), loaded | 355 | ⊘ | ⊘ | ⊘ | **277** | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
 | LDBC SNB (RDF), peak during load | 529 | ⊘ | ⊘ | ⊘ | **364** | ⊘ | ⊘ | ⊘ | ⊘ | ⊘ |
 
 "Loaded" is the memory the load added (after minus before); "peak" is the process tree's absolute peak during the load, interpreter and started engine included.
@@ -399,13 +399,13 @@ Single-threaded.
 
 ✓: an answer-check-only case agrees; it has no time budget and is not ranked.
 
-graph-bench fa03085 · Grafeo 0.6.4 (pypi) · aarch64, 16 cores, Linux-6.5.0-1024-aws-aarch64-with-glibc2.35 · 2026-12-26 · selection full · bench mode
+graph-bench 7192a55 · Grafeo 0.6.5 (pypi) · aarch64, 16 cores, Linux-6.5.0-1024-aws-aarch64-with-glibc2.35 · 2027-01-02 · selection full · bench mode
 
 Local snapshot†: graph-bench ebfbf59 · Grafeo 0.6.1 (pypi) · AMD Ryzen 7 7800X3D 8-Core Processor, 16 cores, Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.39 · 2026-11-02 · selection full · bench mode
 
 | Database | Version | Process | Storage | Threads |
 |---|---|---|---|---|
-| Grafeo | 0.6.4 | in-process | in-memory | single-threaded executor |
+| Grafeo | 0.6.5 | in-process | in-memory | single-threaded executor |
 | DuckDB + DuckPGQ | 2.0.1 | in-process | in-memory | SET threads=1 |
 | LadybugDB | 0.24.1 | in-process | in-memory | max_num_threads=1 |
 | NeuG | 0.4.1 | in-process | in-memory | max_thread_num=1; embedded queries are single-threaded |
